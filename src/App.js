@@ -1,25 +1,20 @@
-import logo from './logo.svg';
+import React from 'react';
 import './App.css';
+import HeaderElement from './component/Header';
+import FooterElement from './component/Footer';
+import SidebarElement from './component/Sidebar';
+import MainElement from './component/Main';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <HeaderElement />
+      <div className='main-content'>
+        <SidebarElement />
+        <MainElement />
+      </div>
+      <FooterElement />
     </div>
   );
-}
-
+};
 export default App;

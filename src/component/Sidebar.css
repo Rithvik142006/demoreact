@@ -1,0 +1,22 @@
+.sidebar {
+    background-color: #7e5840; 
+    padding: 20px; 
+    width: 250px; 
+    height: 100vh;
+    overflow-y: auto;
+  }
+  .sidebar table {
+    width: 100%; 
+    border-collapse: collapse; 
+  }
+  .sidebar tr {
+    border-bottom: 1px solid #ddd;
+  }
+  .sidebar td {
+    padding: 10px; 
+    text-align: left; 
+    color: #ddd;
+  }
+  .sidebar tr:hover {
+    background-color: #956445; 
+  }
